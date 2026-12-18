@@ -1,0 +1,11 @@
+# Dependencies and local build/test output
+node_modules/
+coverage/
+*.log
+
+# OS and editor metadata
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/

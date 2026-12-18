@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36">
+  <defs>
+    <linearGradient id="dsh-window-pin-body" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#5577f6"/>
+      <stop offset="1" stop-color="#2f50df"/>
+    </linearGradient>
+  </defs>
+  <rect x="4.5" y="6" width="27" height="24" rx="5.5" fill="#eaf0ff"/>
+  <path d="M4.5 11.5A5.5 5.5 0 0 1 10 6h16a5.5 5.5 0 0 1 5.5 5.5V12h-27z" fill="#c7d6ff"/>
+  <circle cx="9.2" cy="9.3" r="1" fill="#6785f2"/>
+  <circle cx="12.6" cy="9.3" r="1" fill="#6785f2"/>
+  <circle cx="16" cy="9.3" r="1" fill="#6785f2"/>
+  <g transform="translate(10.2 8.2) scale(0.66)">
+    <path
+      d="M9 10.76a2 2 0 0 1-1.11 1.79l-1.78.9A2 2 0 0 0 4 15.24V16a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-.76a2 2 0 0 0-1.11-1.79l-1.78-.9A2 2 0 0 1 15 10.76V7a1 1 0 0 1 1-1 2 2 0 0 0 0-4H8a2 2 0 0 0 0 4 1 1 0 0 1 1 1z"
+      fill="url(#dsh-window-pin-body)"
+      stroke="#ffffff"
+      stroke-width="2"
+      stroke-linejoin="round"
+      paint-order="stroke"
+    />
+    <path d="M12 17v5" fill="none" stroke="#3758e3" stroke-width="3.2" stroke-linecap="round"/>
+  </g>
+</svg>

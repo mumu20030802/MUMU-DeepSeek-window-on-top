@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "窗口置顶",
+    "description": "在 Windows 标题栏的窗口控制按钮左侧添加一个固定按钮。点击即可让 DeepSeek Harness 始终显示在其他窗口之上，再次点击取消。仅支持 Windows 桌面版；关闭插件会移除按钮并自动取消置顶。"
+  }
+}

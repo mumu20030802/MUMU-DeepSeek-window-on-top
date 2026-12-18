@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Window pin",
+    "description": "Adds a pushpin button immediately left of the Windows title-bar controls. Click it to keep DeepSeek Harness above other windows; click again to unpin. Windows desktop only. Turning the plugin off removes the button and releases an active pin."
+  }
+}

@@ -1,0 +1,3 @@
+- insert:
+    - id: deepseek-window-pin
+      name: '@local/deepseek-window-pin'
